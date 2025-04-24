@@ -2758,6 +2758,7 @@
                                 <option value="openrouter">OpenRouter</option>
                                 <option value="perplexity">Perplexity</option>
                                 <option value="scale">Scale</option>
+                                <option value="siliconflow">SiliconFlow</option>
                                 <option value="windowai">Window AI</option>
                                 <option value="xai">xAI (Grok)</option>
                             </optgroup>
@@ -3326,6 +3327,24 @@
                                     <option value="deepseek-chat">deepseek-chat</option>
                                     <option value="deepseek-coder">deepseek-coder</option>
                                     <option value="deepseek-reasoner">deepseek-reasoner</option>
+                                </select>
+                            </div>
+                        </div>
+                        <div id="siliconflow_form" data-source="siliconflow">
+                            <h4 data-i18n="SiliconFlow API Key">SiliconFlow API Key</h4>
+                            <div class="flex-container">
+                                <input id="api_key_siliconflow" name="api_key_siliconflow" class="text_pole flex1" value="" type="text" autocomplete="off">
+                                <div title="Clear your API key" data-i18n="[title]Clear your API key" class="menu_button fa-solid fa-circle-xmark clear-api-key" data-key="api_key_siliconflow"></div>
+                            </div>
+                            <div data-for="api_key_siliconflow" class="neutral_warning" data-i18n="For privacy reasons, your API key will be hidden after you reload the page.">
+                                For privacy reasons, your API key will be hidden after you reload the page.
+                            </div>
+                            <div>
+                                <h4 data-i18n="SiliconFlow Model">SiliconFlow Model</h4>
+                                <select id="model_siliconflow_select">
+                                    <option value="deepseek-ai/DeepSeek-V3">deepseek-ai/DeepSeek-V3</option>
+                                    <option value="deepseek-ai/DeepSeek-R1">deepseek-ai/DeepSeek-R1</option>
+                                    <option value="Qwen/QwQ-32B">Qwen/QwQ-32B</option>
                                 </select>
                             </div>
                         </div>
